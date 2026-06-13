@@ -24,7 +24,7 @@ apt install git -y
 
 pip install requests
 
-git clone https://github.com/mao2116/mmail
+git clone https://github.com/mao2116/mmail](https://github.com/playdoh181/Sdominio
 
 ```
 
